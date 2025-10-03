@@ -21,7 +21,7 @@ class MainActivity : ComponentActivity() {
             CicdpracticeTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     Greeting(
-                        name = "Android",
+                        name = "CI/CD Practice",
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
